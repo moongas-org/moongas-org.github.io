@@ -1,13 +1,19 @@
 {
     "cSpell.words": [
+        "acoustid",
+        "acoustids",
         "albumartist",
         "blacksheep",
+        "fpcalc",
+        "ISRCs",
         "Javalin",
+        "MBIDs",
         "mediascan",
         "mediascripts",
         "mediatest",
         "mediatunes",
         "Moongas",
+        "musicbrainz",
         "Pytest"
     ]
 }
