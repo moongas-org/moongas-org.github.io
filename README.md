@@ -6,6 +6,15 @@ Welcome to the **Moongas Organization** GitHub Pages website.
 
 This repository hosts the organization’s public website. It was created as a public GitHub Pages project.
 
+Moongas software isn't quite ready for the general public yet, but it's open source software to give you full control of your music collection, by storing metadata such as Spotify track IDs in Yaml files that live alongside your MP3/FLAC files if you have them (if you don't, that's fine, media files are optional in Moongas collections). 
+
+Although expansive, moongas.org/mediatunes is merely a demo of how Moongas seeks to enable anyone to self-host and share their music collection (either publicly or on your home network, or both).
+
+The idea is to store not only Spotify track IDs, but also IDs for various other streaming services, as well as MusicBrainz IDs and ISRC numbers. This way you will regain complete control of your music collection and not be chained to a single streaming platform, with an opaque algorithm and on which tracks can disappear overnight, and which may increase subscription fees at any time.
+
+Local music files are great, but you can't share them without violating copyright laws and listening to them doesn't increase the play counts for the artists you love. Moongas bridges the gap, letting you have the best of both worlds—local media and multi-platform streaming playback capability for tracks in a collection in which you retain complete control of your files instead of giving up control to a single streaming platform.
+
+
 ## Repository
 
 - [moongas.org](https://moongas.org)
@@ -28,6 +37,11 @@ The Moongas organization maintains these public repositories:
 
 
 ## The Philosophy of Moongas
+
+### The goal of Moongas is optimum freedom
+
+Streaming platforms require us surrender too much freedom.
+Loose collections of music files offer maximum freedom, however there are severe disadvantages to being so unstructured, e.g. difficulty finding what you want to listen to, missing or incorrect metadata, missing album art, the list goes on. The philosopher G.F.W. Hegel said "Freiheit ist die Einsicht in die Notwendigkeit", which translates in English to "Freedom is the insight into necessity" (or "Freedom is the recognition of necessity", depending on who you ask). By deliberately and prudently giving up some freedoms, we can secure a great deal of other freedoms that we might otherwise lose. Example: Interchangeable parts. By giving up the freedom to manufacture products using nuts and bolt of sizes other than standard sizes like metric or SAE, we gain the freedom of being able to work on any product with only two sets of tools, instead of having to buy tools and extremely specific sizes for each product we want to be able to work on. It means I can let you borrow the metric wrenches I use to work on my Toyota and you can use them to work on your Honda. Adhering to a standard keeps us all freer. Therefore standards are a necessity. Moongas intends to become a standard format for local media collections. By adopting the Moongas collection standards, you will gain the freedoms provided by the Moongas suite of media library management tools. You will be able to free yourself from the constraints of isolated local media collections and you will be free from the constraints imposed by individual streaming platforms.
 
 ### Moongas is chronological
 
