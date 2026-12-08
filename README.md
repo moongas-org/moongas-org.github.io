@@ -54,5 +54,5 @@ Moongas collections are meant to be historical archives of popular music culture
 - `artist` tags are required and may differ from `albumartist` on a per-track basis.
 - Album directory names are required to contain the year in square brackets
 - LPs are preferred to Singles (e.g. the _auto-create track yaml_ script will attempt to create LPs instead of Singles)
-- Singles are identified with ` (Single)` in the album directory name, e.g. `Daniel (Single) [1973]`
+- Singles are identified by "(Single)" in the album directory name, e.g. `Daniel (Single) [1973]`
 - Try to avoid _greatest hits_ albums because the year on such albums is not the year the songs were released, so they skew the historicity of the collection
