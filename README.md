@@ -44,11 +44,15 @@ Adhering to a standard keeps us all freer. Therefore standards are a necessity. 
 
 ### Moongas is chronological
 
-Moongas collections are meant to a historical archives of popular music culture. One of the original goals of this collection was to be able to filter music by time period (example use case: 80s dance party). In traditional music collections, the _year_ tag is usually set to the release year of the particular album-pressing, which is often a compilation or a re-release. This makes year sorting not particularly useful, since you may ask for 1990s music and get Paul McCartney. Moongas solves this by adhering to the following rules:
+Moongas collections are meant to be historical archives of popular music culture. One of the original goals of this project was to be able to filter music by time period (example use case: 80s dance party, or the radio stations in the original GTA Vice City game). In traditional music collections, the _year_ tag is usually set to the release year of the particular album-pressing, which is often a compilation or a re-release. This makes year sorting not particularly useful, since you may ask for 1990s music and get Paul McCartney. Moongas solves this by adhering to the following rules:
 
 - Moongas album entries do not correspond to specific pressings or releases but to an album in the abstract sense, therefore qualifiers such as _(Deluxe Edition)_, _(Explicit)_, etc. are stripped from the album name.
+    - Specific recordings are listed in track YAML file data
 - The year of an album is always set to the original or oldest year (typically the year it was recorded, or the year of the original release)
-- Compilation albums are not allowed. Moongas provides scripts like `move_from_various_artists.py` to decompose compilation albums and move the tracks into appropriate individual artist and album directories.
+- Compilation albums are not allowed. This is because Moongas is organized around artists, primarily, and only secondarily around albums. Moongas provides scripts like `move_from_various_artists.py` to decompose compilation albums and move the tracks into appropriate individual artist and album directories.
 - `albumartist` tags are required and must match the album directory name (after escaping) and must be consistent throughout an album.
 - `artist` tags are required and may differ from `albumartist` on a per-track basis.
 - Album directory names are required to contain the year in square brackets
+- LPs are preferred to Singles (e.g. the _auto-create track yaml_ script will attempt to create LPs instead of Singles)
+- Singles are identified with ` (Single)` in the album directory name, e.g. `Daniel (Single) [1973]`
+- Try to avoid _greatest hits_ albums because the year on such albums is not the year the songs were released, so they skew the historicity of the collection
