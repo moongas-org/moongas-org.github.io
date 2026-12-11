@@ -8,7 +8,7 @@ Moongas software isn't quite ready for the general public yet, but it's open sou
 
 Although expansive, the moongas collection live demo site [moongas.org/mediatunes](https://moongas.org/mediatunes) is merely a demo of how Moongas seeks to enable anyone to self-host and share their music collection (either publicly or on your home network, or both).
 
-The idea is to store not only Spotify track IDs, but also IDs for various other streaming services, as well as MusicBrainz IDs and ISRC numbers. This way you will regain complete control of your music collection and not be chained to a single streaming platform, with an opaque algorithm and on which tracks can disappear overnight, and which may increase subscription fees at any time.
+The idea is to store not only Spotify track IDs, but also IDs for various other streaming services, as well as MusicBrainz IDs and ISRC numbers. This way you will regain complete control of your music collection and not be chained to a single streaming platform, where algorithms are opaque, where artists are undercompensated, where tracks can disappear overnight, where subscription fees may be increased at any time, where policies can change overnight, retroactively rendering your app in violation of their terms _ex post facto_ over features you built before the policy was enacted...
 
 Local music files are great, but you can't share them without violating copyright laws and listening to them doesn't increase the play counts for the artists you love. Moongas bridges the gap, enabling you to have the best of both worlds—local media and multi-platform streaming playback capability for tracks in a collection in which you retain complete control of your files instead of giving up control to a single streaming platform.
 
